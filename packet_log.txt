@@ -1,0 +1,1134 @@
+
+=======================================================
+Timestamp         : 2026-12-12 09:14:38
+Packet Number     : 1
+Source IP         : 10.0.2.15
+Destination IP    : 8.8.8.8
+Protocol          : ICMP
+Source Port       : -
+Destination Port  : -
+Payload Preview   : ce 56 1d 6b 00 00 00 00 0e 80 0b 00 00 00 00 00 10 11 12 13 14 15 16 17 18 19 1a 1b 1c 1d 1e 1f
+
+=======================================================
+Timestamp         : 2026-12-12 09:14:38
+Packet Number     : 2
+Source IP         : 8.8.8.8
+Destination IP    : 10.0.2.15
+Protocol          : ICMP
+Source Port       : -
+Destination Port  : -
+Payload Preview   : ce 56 1d 6b 00 00 00 00 0e 80 0b 00 00 00 00 00 10 11 12 13 14 15 16 17 18 19 1a 1b 1c 1d 1e 1f
+
+=======================================================
+Timestamp         : 2026-12-12 09:14:39
+Packet Number     : 3
+Source IP         : 10.0.2.15
+Destination IP    : 8.8.8.8
+Protocol          : ICMP
+Source Port       : -
+Destination Port  : -
+Payload Preview   : cf 56 1d 6b 00 00 00 00 36 87 0b 00 00 00 00 00 10 11 12 13 14 15 16 17 18 19 1a 1b 1c 1d 1e 1f
+
+=======================================================
+Timestamp         : 2026-12-12 09:14:39
+Packet Number     : 4
+Source IP         : 8.8.8.8
+Destination IP    : 10.0.2.15
+Protocol          : ICMP
+Source Port       : -
+Destination Port  : -
+Payload Preview   : cf 56 1d 6b 00 00 00 00 36 87 0b 00 00 00 00 00 10 11 12 13 14 15 16 17 18 19 1a 1b 1c 1d 1e 1f
+
+=======================================================
+Timestamp         : 2026-12-12 09:14:40
+Packet Number     : 5
+Source IP         : 10.0.2.15
+Destination IP    : 8.8.8.8
+Protocol          : ICMP
+Source Port       : -
+Destination Port  : -
+Payload Preview   : d0 56 1d 6b 00 00 00 00 cb 8d 0b 00 00 00 00 00 10 11 12 13 14 15 16 17 18 19 1a 1b 1c 1d 1e 1f
+
+=======================================================
+Timestamp         : 2026-12-12 09:14:40
+Packet Number     : 6
+Source IP         : 8.8.8.8
+Destination IP    : 10.0.2.15
+Protocol          : ICMP
+Source Port       : -
+Destination Port  : -
+Payload Preview   : d0 56 1d 6b 00 00 00 00 cb 8d 0b 00 00 00 00 00 10 11 12 13 14 15 16 17 18 19 1a 1b 1c 1d 1e 1f
+
+=======================================================
+Timestamp         : 2026-12-12 09:14:41
+Packet Number     : 7
+Source IP         : 10.0.2.15
+Destination IP    : 8.8.8.8
+Protocol          : ICMP
+Source Port       : -
+Destination Port  : -
+Payload Preview   : d1 56 1d 6b 00 00 00 00 f5 91 0b 00 00 00 00 00 10 11 12 13 14 15 16 17 18 19 1a 1b 1c 1d 1e 1f
+
+=======================================================
+Timestamp         : 2026-12-12 09:14:41
+Packet Number     : 8
+Source IP         : 8.8.8.8
+Destination IP    : 10.0.2.15
+Protocol          : ICMP
+Source Port       : -
+Destination Port  : -
+Payload Preview   : d1 56 1d 6b 00 00 00 00 f5 91 0b 00 00 00 00 00 10 11 12 13 14 15 16 17 18 19 1a 1b 1c 1d 1e 1f
+
+=======================================================
+Timestamp         : 2026-12-12 09:14:42
+Packet Number     : 9
+Source IP         : 10.0.2.15
+Destination IP    : 8.8.8.8
+Protocol          : ICMP
+Source Port       : -
+Destination Port  : -
+Payload Preview   : d2 56 1d 6b 00 00 00 00 d2 98 0b 00 00 00 00 00 10 11 12 13 14 15 16 17 18 19 1a 1b 1c 1d 1e 1f
+
+=======================================================
+Timestamp         : 2026-12-12 09:14:42
+Packet Number     : 10
+Source IP         : 8.8.8.8
+Destination IP    : 10.0.2.15
+Protocol          : ICMP
+Source Port       : -
+Destination Port  : -
+Payload Preview   : d2 56 1d 6b 00 00 00 00 d2 98 0b 00 00 00 00 00 10 11 12 13 14 15 16 17 18 19 1a 1b 1c 1d 1e 1f
+
+=======================================================
+Timestamp         : 2026-12-12 09:17:22
+Packet Number     : 1
+Source IP         : 10.0.2.15
+Destination IP    : 10.165.93.116
+Protocol          : UDP
+Source Port       : 34241
+Destination Port  : 53
+Payload Preview   : No Raw Payload
+
+=======================================================
+Timestamp         : 2026-12-12 09:17:22
+Packet Number     : 2
+Source IP         : 10.0.2.15
+Destination IP    : 10.165.93.116
+Protocol          : UDP
+Source Port       : 34875
+Destination Port  : 53
+Payload Preview   : No Raw Payload
+
+=======================================================
+Timestamp         : 2026-12-12 09:17:23
+Packet Number     : 3
+Source IP         : 10.165.93.116
+Destination IP    : 10.0.2.15
+Protocol          : UDP
+Source Port       : 53
+Destination Port  : 34241
+Payload Preview   : No Raw Payload
+
+=======================================================
+Timestamp         : 2026-12-12 09:17:23
+Packet Number     : 4
+Source IP         : 10.165.93.116
+Destination IP    : 10.0.2.15
+Protocol          : UDP
+Source Port       : 53
+Destination Port  : 34875
+Payload Preview   : No Raw Payload
+
+=======================================================
+Timestamp         : 2026-12-12 09:17:30
+Packet Number     : 5
+Source IP         : 10.0.2.15
+Destination IP    : 10.165.93.116
+Protocol          : UDP
+Source Port       : 37424
+Destination Port  : 53
+Payload Preview   : No Raw Payload
+
+=======================================================
+Timestamp         : 2026-12-12 09:17:30
+Packet Number     : 6
+Source IP         : 10.165.93.116
+Destination IP    : 10.0.2.15
+Protocol          : UDP
+Source Port       : 53
+Destination Port  : 37424
+Payload Preview   : No Raw Payload
+
+=======================================================
+Timestamp         : 2026-12-12 09:17:30
+Packet Number     : 7
+Source IP         : 10.0.2.15
+Destination IP    : 10.165.93.116
+Protocol          : UDP
+Source Port       : 54649
+Destination Port  : 53
+Payload Preview   : No Raw Payload
+
+=======================================================
+Timestamp         : 2026-12-12 09:17:30
+Packet Number     : 8
+Source IP         : 10.165.93.116
+Destination IP    : 10.0.2.15
+Protocol          : UDP
+Source Port       : 53
+Destination Port  : 54649
+Payload Preview   : No Raw Payload
+
+=======================================================
+Timestamp         : 2026-12-12 09:18:40
+Packet Number     : 9
+Source IP         : 10.0.2.15
+Destination IP    : 10.165.93.116
+Protocol          : UDP
+Source Port       : 59758
+Destination Port  : 53
+Payload Preview   : No Raw Payload
+
+=======================================================
+Timestamp         : 2026-12-12 09:18:40
+Packet Number     : 10
+Source IP         : 10.0.2.15
+Destination IP    : 10.165.93.116
+Protocol          : UDP
+Source Port       : 57544
+Destination Port  : 53
+Payload Preview   : No Raw Payload
+
+=======================================================
+Timestamp         : 2026-12-12 09:18:40
+Packet Number     : 11
+Source IP         : 10.165.93.116
+Destination IP    : 10.0.2.15
+Protocol          : UDP
+Source Port       : 53
+Destination Port  : 57544
+Payload Preview   : No Raw Payload
+
+=======================================================
+Timestamp         : 2026-12-12 09:18:40
+Packet Number     : 12
+Source IP         : 10.165.93.116
+Destination IP    : 10.0.2.15
+Protocol          : UDP
+Source Port       : 53
+Destination Port  : 59758
+Payload Preview   : No Raw Payload
+
+=======================================================
+Timestamp         : 2026-12-12 09:18:40
+Packet Number     : 13
+Source IP         : 10.0.2.15
+Destination IP    : 104.20.23.154
+Protocol          : TCP
+Source Port       : 56008
+Destination Port  : 443
+Payload Preview   : No Raw Payload
+
+=======================================================
+Timestamp         : 2026-12-12 09:18:41
+Packet Number     : 14
+Source IP         : 104.20.23.154
+Destination IP    : 10.0.2.15
+Protocol          : TCP
+Source Port       : 443
+Destination Port  : 56008
+Payload Preview   : No Raw Payload
+
+=======================================================
+Timestamp         : 2026-12-12 09:18:41
+Packet Number     : 15
+Source IP         : 10.0.2.15
+Destination IP    : 104.20.23.154
+Protocol          : TCP
+Source Port       : 56008
+Destination Port  : 443
+Payload Preview   : No Raw Payload
+
+=======================================================
+Timestamp         : 2026-12-12 09:34:32
+Packet Number     : 1
+Source IP         : 10.0.2.15
+Destination IP    : 8.8.8.8
+Protocol          : ICMP
+Source Port       : -
+Destination Port  : -
+Payload Preview   : 78 5b 1d 6b 00 00 00 00 1c ca 03 00 00 00 00 00 10 11 12 13 14 15 16 17 18 19 1a 1b 1c 1d 1e 1f
+
+=======================================================
+Timestamp         : 2026-12-12 09:34:32
+Packet Number     : 2
+Source IP         : 8.8.8.8
+Destination IP    : 10.0.2.15
+Protocol          : ICMP
+Source Port       : -
+Destination Port  : -
+Payload Preview   : 78 5b 1d 6b 00 00 00 00 1c ca 03 00 00 00 00 00 10 11 12 13 14 15 16 17 18 19 1a 1b 1c 1d 1e 1f
+
+=======================================================
+Timestamp         : 2026-12-12 09:34:33
+Packet Number     : 3
+Source IP         : 10.0.2.15
+Destination IP    : 8.8.8.8
+Protocol          : ICMP
+Source Port       : -
+Destination Port  : -
+Payload Preview   : 79 5b 1d 6b 00 00 00 00 0a ce 03 00 00 00 00 00 10 11 12 13 14 15 16 17 18 19 1a 1b 1c 1d 1e 1f
+
+=======================================================
+Timestamp         : 2026-12-12 09:34:33
+Packet Number     : 4
+Source IP         : 8.8.8.8
+Destination IP    : 10.0.2.15
+Protocol          : ICMP
+Source Port       : -
+Destination Port  : -
+Payload Preview   : 79 5b 1d 6b 00 00 00 00 0a ce 03 00 00 00 00 00 10 11 12 13 14 15 16 17 18 19 1a 1b 1c 1d 1e 1f
+
+=======================================================
+Timestamp         : 2026-12-12 09:34:34
+Packet Number     : 5
+Source IP         : 10.0.2.15
+Destination IP    : 8.8.8.8
+Protocol          : ICMP
+Source Port       : -
+Destination Port  : -
+Payload Preview   : 7a 5b 1d 6b 00 00 00 00 60 ce 03 00 00 00 00 00 10 11 12 13 14 15 16 17 18 19 1a 1b 1c 1d 1e 1f
+
+=======================================================
+Timestamp         : 2026-12-12 09:34:34
+Packet Number     : 6
+Source IP         : 8.8.8.8
+Destination IP    : 10.0.2.15
+Protocol          : ICMP
+Source Port       : -
+Destination Port  : -
+Payload Preview   : 7a 5b 1d 6b 00 00 00 00 60 ce 03 00 00 00 00 00 10 11 12 13 14 15 16 17 18 19 1a 1b 1c 1d 1e 1f
+
+=======================================================
+Timestamp         : 2026-12-12 09:34:35
+Packet Number     : 7
+Source IP         : 10.0.2.15
+Destination IP    : 8.8.8.8
+Protocol          : ICMP
+Source Port       : -
+Destination Port  : -
+Payload Preview   : 7b 5b 1d 6b 00 00 00 00 6d d3 03 00 00 00 00 00 10 11 12 13 14 15 16 17 18 19 1a 1b 1c 1d 1e 1f
+
+=======================================================
+Timestamp         : 2026-12-12 09:34:35
+Packet Number     : 8
+Source IP         : 8.8.8.8
+Destination IP    : 10.0.2.15
+Protocol          : ICMP
+Source Port       : -
+Destination Port  : -
+Payload Preview   : 7b 5b 1d 6b 00 00 00 00 6d d3 03 00 00 00 00 00 10 11 12 13 14 15 16 17 18 19 1a 1b 1c 1d 1e 1f
+
+=======================================================
+Timestamp         : 2026-12-12 09:34:36
+Packet Number     : 9
+Source IP         : 10.0.2.15
+Destination IP    : 8.8.8.8
+Protocol          : ICMP
+Source Port       : -
+Destination Port  : -
+Payload Preview   : 7c 5b 1d 6b 00 00 00 00 6b d4 03 00 00 00 00 00 10 11 12 13 14 15 16 17 18 19 1a 1b 1c 1d 1e 1f
+
+=======================================================
+Timestamp         : 2026-12-12 09:34:36
+Packet Number     : 10
+Source IP         : 8.8.8.8
+Destination IP    : 10.0.2.15
+Protocol          : ICMP
+Source Port       : -
+Destination Port  : -
+Payload Preview   : 7c 5b 1d 6b 00 00 00 00 6b d4 03 00 00 00 00 00 10 11 12 13 14 15 16 17 18 19 1a 1b 1c 1d 1e 1f
+
+=======================================================
+Timestamp         : 2026-12-12 09:36:04
+Packet Number     : 1
+Source IP         : 10.0.2.15
+Destination IP    : 8.8.8.8
+Protocol          : ICMP
+Source Port       : -
+Destination Port  : -
+Payload Preview   : d4 5b 1d 6b 00 00 00 00 c0 87 05 00 00 00 00 00 10 11 12 13 14 15 16 17 18 19 1a 1b 1c 1d 1e 1f
+
+=======================================================
+Timestamp         : 2026-12-12 09:36:04
+Packet Number     : 2
+Source IP         : 8.8.8.8
+Destination IP    : 10.0.2.15
+Protocol          : ICMP
+Source Port       : -
+Destination Port  : -
+Payload Preview   : d4 5b 1d 6b 00 00 00 00 c0 87 05 00 00 00 00 00 10 11 12 13 14 15 16 17 18 19 1a 1b 1c 1d 1e 1f
+
+=======================================================
+Timestamp         : 2026-12-12 09:36:05
+Packet Number     : 3
+Source IP         : 10.0.2.15
+Destination IP    : 8.8.8.8
+Protocol          : ICMP
+Source Port       : -
+Destination Port  : -
+Payload Preview   : d5 5b 1d 6b 00 00 00 00 e8 92 05 00 00 00 00 00 10 11 12 13 14 15 16 17 18 19 1a 1b 1c 1d 1e 1f
+
+=======================================================
+Timestamp         : 2026-12-12 09:36:05
+Packet Number     : 4
+Source IP         : 8.8.8.8
+Destination IP    : 10.0.2.15
+Protocol          : ICMP
+Source Port       : -
+Destination Port  : -
+Payload Preview   : d5 5b 1d 6b 00 00 00 00 e8 92 05 00 00 00 00 00 10 11 12 13 14 15 16 17 18 19 1a 1b 1c 1d 1e 1f
+
+=======================================================
+Timestamp         : 2026-12-12 09:36:06
+Packet Number     : 5
+Source IP         : 10.0.2.15
+Destination IP    : 8.8.8.8
+Protocol          : ICMP
+Source Port       : -
+Destination Port  : -
+Payload Preview   : d6 5b 1d 6b 00 00 00 00 ba 9d 05 00 00 00 00 00 10 11 12 13 14 15 16 17 18 19 1a 1b 1c 1d 1e 1f
+
+=======================================================
+Timestamp         : 2026-12-12 09:36:06
+Packet Number     : 6
+Source IP         : 8.8.8.8
+Destination IP    : 10.0.2.15
+Protocol          : ICMP
+Source Port       : -
+Destination Port  : -
+Payload Preview   : d6 5b 1d 6b 00 00 00 00 ba 9d 05 00 00 00 00 00 10 11 12 13 14 15 16 17 18 19 1a 1b 1c 1d 1e 1f
+
+=======================================================
+Timestamp         : 2026-12-12 09:36:07
+Packet Number     : 7
+Source IP         : 10.0.2.15
+Destination IP    : 8.8.8.8
+Protocol          : ICMP
+Source Port       : -
+Destination Port  : -
+Payload Preview   : d7 5b 1d 6b 00 00 00 00 1e b2 05 00 00 00 00 00 10 11 12 13 14 15 16 17 18 19 1a 1b 1c 1d 1e 1f
+
+=======================================================
+Timestamp         : 2026-12-12 09:36:07
+Packet Number     : 8
+Source IP         : 8.8.8.8
+Destination IP    : 10.0.2.15
+Protocol          : ICMP
+Source Port       : -
+Destination Port  : -
+Payload Preview   : d7 5b 1d 6b 00 00 00 00 1e b2 05 00 00 00 00 00 10 11 12 13 14 15 16 17 18 19 1a 1b 1c 1d 1e 1f
+
+=======================================================
+Timestamp         : 2026-12-12 09:36:08
+Packet Number     : 9
+Source IP         : 10.0.2.15
+Destination IP    : 8.8.8.8
+Protocol          : ICMP
+Source Port       : -
+Destination Port  : -
+Payload Preview   : d8 5b 1d 6b 00 00 00 00 f9 b7 05 00 00 00 00 00 10 11 12 13 14 15 16 17 18 19 1a 1b 1c 1d 1e 1f
+
+=======================================================
+Timestamp         : 2026-12-12 09:36:08
+Packet Number     : 10
+Source IP         : 8.8.8.8
+Destination IP    : 10.0.2.15
+Protocol          : ICMP
+Source Port       : -
+Destination Port  : -
+Payload Preview   : d8 5b 1d 6b 00 00 00 00 f9 b7 05 00 00 00 00 00 10 11 12 13 14 15 16 17 18 19 1a 1b 1c 1d 1e 1f
+
+=======================================================
+Timestamp         : 2026-12-12 09:36:11
+Packet Number     : 11
+Source IP         : 10.0.2.15
+Destination IP    : 10.165.93.116
+Protocol          : UDP
+Source Port       : 50393
+Destination Port  : 53
+Payload Preview   : No Raw Payload
+
+=======================================================
+Timestamp         : 2026-12-12 09:36:11
+Packet Number     : 12
+Source IP         : 10.165.93.116
+Destination IP    : 10.0.2.15
+Protocol          : UDP
+Source Port       : 53
+Destination Port  : 50393
+Payload Preview   : No Raw Payload
+
+=======================================================
+Timestamp         : 2026-12-12 09:36:11
+Packet Number     : 13
+Source IP         : 10.0.2.15
+Destination IP    : 10.165.93.116
+Protocol          : UDP
+Source Port       : 51052
+Destination Port  : 53
+Payload Preview   : No Raw Payload
+
+=======================================================
+Timestamp         : 2026-12-12 09:36:11
+Packet Number     : 14
+Source IP         : 10.165.93.116
+Destination IP    : 10.0.2.15
+Protocol          : UDP
+Source Port       : 53
+Destination Port  : 51052
+Payload Preview   : No Raw Payload
+
+=======================================================
+Timestamp         : 2026-12-12 09:36:16
+Packet Number     : 15
+Source IP         : 10.0.2.15
+Destination IP    : 10.165.93.116
+Protocol          : UDP
+Source Port       : 52304
+Destination Port  : 53
+Payload Preview   : No Raw Payload
+
+=======================================================
+Timestamp         : 2026-12-12 09:36:16
+Packet Number     : 16
+Source IP         : 10.0.2.15
+Destination IP    : 10.165.93.116
+Protocol          : UDP
+Source Port       : 36216
+Destination Port  : 53
+Payload Preview   : No Raw Payload
+
+=======================================================
+Timestamp         : 2026-12-12 09:36:16
+Packet Number     : 17
+Source IP         : 10.165.93.116
+Destination IP    : 10.0.2.15
+Protocol          : UDP
+Source Port       : 53
+Destination Port  : 52304
+Payload Preview   : No Raw Payload
+
+=======================================================
+Timestamp         : 2026-12-12 09:36:16
+Packet Number     : 18
+Source IP         : 10.165.93.116
+Destination IP    : 10.0.2.15
+Protocol          : UDP
+Source Port       : 53
+Destination Port  : 36216
+Payload Preview   : No Raw Payload
+
+=======================================================
+Timestamp         : 2026-12-12 09:41:12
+Packet Number     : 1
+Source IP         : 10.0.2.15
+Destination IP    : 8.8.8.8
+Protocol          : ICMP
+Source Port       : -
+Destination Port  : -
+Payload Preview   : 08 5d 1d 6b 00 00 00 00 1b 21 08 00 00 00 00 00 10 11 12 13 14 15 16 17 18 19 1a 1b 1c 1d 1e 1f
+
+=======================================================
+Timestamp         : 2026-12-12 09:41:12
+Packet Number     : 2
+Source IP         : 8.8.8.8
+Destination IP    : 10.0.2.15
+Protocol          : ICMP
+Source Port       : -
+Destination Port  : -
+Payload Preview   : 08 5d 1d 6b 00 00 00 00 1b 21 08 00 00 00 00 00 10 11 12 13 14 15 16 17 18 19 1a 1b 1c 1d 1e 1f
+
+=======================================================
+Timestamp         : 2026-12-12 09:41:13
+Packet Number     : 3
+Source IP         : 10.0.2.15
+Destination IP    : 8.8.8.8
+Protocol          : ICMP
+Source Port       : -
+Destination Port  : -
+Payload Preview   : 09 5d 1d 6b 00 00 00 00 67 26 08 00 00 00 00 00 10 11 12 13 14 15 16 17 18 19 1a 1b 1c 1d 1e 1f
+
+=======================================================
+Timestamp         : 2026-12-12 09:41:13
+Packet Number     : 4
+Source IP         : 8.8.8.8
+Destination IP    : 10.0.2.15
+Protocol          : ICMP
+Source Port       : -
+Destination Port  : -
+Payload Preview   : 09 5d 1d 6b 00 00 00 00 67 26 08 00 00 00 00 00 10 11 12 13 14 15 16 17 18 19 1a 1b 1c 1d 1e 1f
+
+=======================================================
+Timestamp         : 2026-12-12 09:41:14
+Packet Number     : 5
+Source IP         : 10.0.2.15
+Destination IP    : 8.8.8.8
+Protocol          : ICMP
+Source Port       : -
+Destination Port  : -
+Payload Preview   : 0a 5d 1d 6b 00 00 00 00 43 2a 08 00 00 00 00 00 10 11 12 13 14 15 16 17 18 19 1a 1b 1c 1d 1e 1f
+
+=======================================================
+Timestamp         : 2026-12-12 09:41:14
+Packet Number     : 6
+Source IP         : 8.8.8.8
+Destination IP    : 10.0.2.15
+Protocol          : ICMP
+Source Port       : -
+Destination Port  : -
+Payload Preview   : 0a 5d 1d 6b 00 00 00 00 43 2a 08 00 00 00 00 00 10 11 12 13 14 15 16 17 18 19 1a 1b 1c 1d 1e 1f
+
+=======================================================
+Timestamp         : 2026-12-12 09:47:52
+Packet Number     : 1
+Source IP         : 10.0.2.15
+Destination IP    : 8.8.8.8
+Protocol          : ICMP
+Source Port       : -
+Destination Port  : -
+Payload Preview   : 98 5e 1d 6b 00 00 00 00 2b 77 07 00 00 00 00 00 10 11 12 13 14 15 16 17 18 19 1a 1b 1c 1d 1e 1f
+
+=======================================================
+Timestamp         : 2026-12-12 09:47:52
+Packet Number     : 2
+Source IP         : 8.8.8.8
+Destination IP    : 10.0.2.15
+Protocol          : ICMP
+Source Port       : -
+Destination Port  : -
+Payload Preview   : 98 5e 1d 6b 00 00 00 00 2b 77 07 00 00 00 00 00 10 11 12 13 14 15 16 17 18 19 1a 1b 1c 1d 1e 1f
+
+=======================================================
+Timestamp         : 2026-12-12 09:47:53
+Packet Number     : 3
+Source IP         : 10.0.2.15
+Destination IP    : 8.8.8.8
+Protocol          : ICMP
+Source Port       : -
+Destination Port  : -
+Payload Preview   : 99 5e 1d 6b 00 00 00 00 6b 7a 07 00 00 00 00 00 10 11 12 13 14 15 16 17 18 19 1a 1b 1c 1d 1e 1f
+
+=======================================================
+Timestamp         : 2026-12-12 09:47:53
+Packet Number     : 4
+Source IP         : 8.8.8.8
+Destination IP    : 10.0.2.15
+Protocol          : ICMP
+Source Port       : -
+Destination Port  : -
+Payload Preview   : 99 5e 1d 6b 00 00 00 00 6b 7a 07 00 00 00 00 00 10 11 12 13 14 15 16 17 18 19 1a 1b 1c 1d 1e 1f
+
+=======================================================
+Timestamp         : 2026-12-12 09:47:54
+Packet Number     : 5
+Source IP         : 10.0.2.15
+Destination IP    : 8.8.8.8
+Protocol          : ICMP
+Source Port       : -
+Destination Port  : -
+Payload Preview   : 9a 5e 1d 6b 00 00 00 00 ef 7a 07 00 00 00 00 00 10 11 12 13 14 15 16 17 18 19 1a 1b 1c 1d 1e 1f
+
+=======================================================
+Timestamp         : 2026-12-12 09:47:54
+Packet Number     : 6
+Source IP         : 8.8.8.8
+Destination IP    : 10.0.2.15
+Protocol          : ICMP
+Source Port       : -
+Destination Port  : -
+Payload Preview   : 9a 5e 1d 6b 00 00 00 00 ef 7a 07 00 00 00 00 00 10 11 12 13 14 15 16 17 18 19 1a 1b 1c 1d 1e 1f
+
+=======================================================
+Timestamp         : 2026-12-12 09:52:55
+Packet Number     : 1
+Source IP         : 10.0.2.15
+Destination IP    : 10.165.93.116
+Protocol          : UDP
+Source Port       : 33441
+Destination Port  : 53
+DNS Query         : example.com
+Payload Preview   : No Raw Payload
+
+=======================================================
+Timestamp         : 2026-12-12 09:52:56
+Packet Number     : 2
+Source IP         : 10.165.93.116
+Destination IP    : 10.0.2.15
+Protocol          : UDP
+Source Port       : 53
+Destination Port  : 33441
+DNS Query         : example.com
+Payload Preview   : No Raw Payload
+
+=======================================================
+Timestamp         : 2026-12-12 09:52:56
+Packet Number     : 3
+Source IP         : 10.0.2.15
+Destination IP    : 10.165.93.116
+Protocol          : UDP
+Source Port       : 39957
+Destination Port  : 53
+DNS Query         : example.com
+Payload Preview   : No Raw Payload
+
+=======================================================
+Timestamp         : 2026-12-12 09:52:56
+Packet Number     : 4
+Source IP         : 10.165.93.116
+Destination IP    : 10.0.2.15
+Protocol          : UDP
+Source Port       : 53
+Destination Port  : 39957
+DNS Query         : example.com
+Payload Preview   : No Raw Payload
+
+=======================================================
+Timestamp         : 2026-12-12 09:54:26
+Packet Number     : 1
+Source IP         : 10.0.2.15
+Destination IP    : 10.165.93.116
+Protocol          : UDP
+Source Port       : 32834
+Destination Port  : 53
+DNS Query         : example.com
+Payload Preview   : No Raw Payload
+
+=======================================================
+Timestamp         : 2026-12-12 09:54:26
+Packet Number     : 2
+Source IP         : 10.165.93.116
+Destination IP    : 10.0.2.15
+Protocol          : UDP
+Source Port       : 53
+Destination Port  : 32834
+DNS Query         : example.com
+Payload Preview   : No Raw Payload
+
+=======================================================
+Timestamp         : 2026-12-12 09:54:26
+Packet Number     : 3
+Source IP         : 10.0.2.15
+Destination IP    : 10.165.93.116
+Protocol          : UDP
+Source Port       : 41288
+Destination Port  : 53
+DNS Query         : example.com
+Payload Preview   : No Raw Payload
+
+=======================================================
+Timestamp         : 2026-12-12 09:54:26
+Packet Number     : 4
+Source IP         : 10.165.93.116
+Destination IP    : 10.0.2.15
+Protocol          : UDP
+Source Port       : 53
+Destination Port  : 41288
+DNS Query         : example.com
+Payload Preview   : No Raw Payload
+
+=======================================================
+Timestamp         : 2026-12-12 09:59:54
+Packet Number     : 1
+Source IP         : 10.0.2.15
+Destination IP    : 10.165.93.116
+Protocol          : UDP
+Source Port       : 48532
+Destination Port  : 53
+DNS Query         : example.com
+DNS Response      : No DNS Response
+Payload Preview   : No Raw Payload
+
+=======================================================
+Timestamp         : 2026-12-12 09:59:54
+Packet Number     : 2
+Source IP         : 10.165.93.116
+Destination IP    : 10.0.2.15
+Protocol          : UDP
+Source Port       : 53
+Destination Port  : 48532
+DNS Query         : example.com
+DNS Response      : example.com -> 172.66.147.243, example.com -> 104.20.23.154
+Payload Preview   : No Raw Payload
+
+=======================================================
+Timestamp         : 2026-12-12 09:59:54
+Packet Number     : 3
+Source IP         : 10.0.2.15
+Destination IP    : 10.165.93.116
+Protocol          : UDP
+Source Port       : 44303
+Destination Port  : 53
+DNS Query         : example.com
+DNS Response      : No DNS Response
+Payload Preview   : No Raw Payload
+
+=======================================================
+Timestamp         : 2026-12-12 09:59:54
+Packet Number     : 4
+Source IP         : 10.165.93.116
+Destination IP    : 10.0.2.15
+Protocol          : UDP
+Source Port       : 53
+Destination Port  : 44303
+DNS Query         : example.com
+DNS Response      : No IPv4 A Record Found
+Payload Preview   : No Raw Payload
+
+=======================================================
+Timestamp         : 2026-12-12 10:10:25
+Packet Number     : 1
+Source IP         : 10.0.2.15
+Destination IP    : 10.165.93.116
+Protocol          : UDP
+Source Port       : 32801
+Destination Port  : 53
+DNS Query         : example.com
+DNS Response      : No DNS Response
+Payload Preview   : No Raw Payload
+
+=======================================================
+Timestamp         : 2026-12-12 10:10:25
+Packet Number     : 2
+Source IP         : 10.165.93.116
+Destination IP    : 10.0.2.15
+Protocol          : UDP
+Source Port       : 53
+Destination Port  : 32801
+DNS Query         : example.com
+DNS Response      : No Readable DNS Answer
+Payload Preview   : No Raw Payload
+
+=======================================================
+Timestamp         : 2026-12-12 10:10:26
+Packet Number     : 3
+Source IP         : 10.0.2.15
+Destination IP    : 10.165.93.116
+Protocol          : UDP
+Source Port       : 57095
+Destination Port  : 53
+DNS Query         : example.com
+DNS Response      : No DNS Response
+Payload Preview   : No Raw Payload
+
+=======================================================
+Timestamp         : 2026-12-12 10:10:26
+Packet Number     : 4
+Source IP         : 10.165.93.116
+Destination IP    : 10.0.2.15
+Protocol          : UDP
+Source Port       : 53
+Destination Port  : 57095
+DNS Query         : example.com
+DNS Response      : No Readable DNS Answer
+Payload Preview   : No Raw Payload
+
+=======================================================
+Timestamp         : 2026-12-12 10:21:59
+Packet Number     : 1
+Source IP         : 10.0.2.15
+Destination IP    : 10.165.93.116
+Protocol          : UDP
+Source Port       : 46299
+Destination Port  : 53
+DNS Query         : example.com
+DNS Response      : No DNS Response
+Payload Preview   : No Raw Payload
+
+=======================================================
+Timestamp         : 2026-12-12 10:21:59
+Packet Number     : 2
+Source IP         : 10.165.93.116
+Destination IP    : 10.0.2.15
+Protocol          : UDP
+Source Port       : 53
+Destination Port  : 46299
+DNS Query         : example.com
+DNS Response      : No Readable DNS Answer
+Payload Preview   : No Raw Payload
+
+=======================================================
+Timestamp         : 2026-12-12 10:21:59
+Packet Number     : 3
+Source IP         : 10.0.2.15
+Destination IP    : 10.165.93.116
+Protocol          : UDP
+Source Port       : 55885
+Destination Port  : 53
+DNS Query         : example.com
+DNS Response      : No DNS Response
+Payload Preview   : No Raw Payload
+
+=======================================================
+Timestamp         : 2026-12-12 10:21:59
+Packet Number     : 4
+Source IP         : 10.165.93.116
+Destination IP    : 10.0.2.15
+Protocol          : UDP
+Source Port       : 53
+Destination Port  : 55885
+DNS Query         : example.com
+DNS Response      : No Readable DNS Answer
+Payload Preview   : No Raw Payload
+
+=======================================================
+Timestamp         : 2026-12-12 10:22:04
+Packet Number     : 5
+Source IP         : 10.0.2.15
+Destination IP    : 8.8.8.8
+Protocol          : ICMP
+Source Port       : -
+Destination Port  : -
+DNS Query         : No DNS Query
+DNS Response      : No DNS Response
+Payload Preview   : 9c 66 1d 6b 00 00 00 00 5a e8 0c 00 00 00 00 00 10 11 12 13 14 15 16 17 18 19 1a 1b 1c 1d 1e 1f
+
+=======================================================
+Timestamp         : 2026-12-12 10:22:05
+Packet Number     : 6
+Source IP         : 8.8.8.8
+Destination IP    : 10.0.2.15
+Protocol          : ICMP
+Source Port       : -
+Destination Port  : -
+DNS Query         : No DNS Query
+DNS Response      : No DNS Response
+Payload Preview   : 9c 66 1d 6b 00 00 00 00 5a e8 0c 00 00 00 00 00 10 11 12 13 14 15 16 17 18 19 1a 1b 1c 1d 1e 1f
+
+=======================================================
+Timestamp         : 2026-12-12 10:22:05
+Packet Number     : 7
+Source IP         : 10.0.2.15
+Destination IP    : 8.8.8.8
+Protocol          : ICMP
+Source Port       : -
+Destination Port  : -
+DNS Query         : No DNS Query
+DNS Response      : No DNS Response
+Payload Preview   : 9d 66 1d 6b 00 00 00 00 8e f2 0c 00 00 00 00 00 10 11 12 13 14 15 16 17 18 19 1a 1b 1c 1d 1e 1f
+
+=======================================================
+Timestamp         : 2026-12-12 10:22:05
+Packet Number     : 8
+Source IP         : 8.8.8.8
+Destination IP    : 10.0.2.15
+Protocol          : ICMP
+Source Port       : -
+Destination Port  : -
+DNS Query         : No DNS Query
+DNS Response      : No DNS Response
+Payload Preview   : 9d 66 1d 6b 00 00 00 00 8e f2 0c 00 00 00 00 00 10 11 12 13 14 15 16 17 18 19 1a 1b 1c 1d 1e 1f
+
+=======================================================
+Timestamp         : 2026-12-12 10:22:06
+Packet Number     : 9
+Source IP         : 10.0.2.15
+Destination IP    : 8.8.8.8
+Protocol          : ICMP
+Source Port       : -
+Destination Port  : -
+DNS Query         : No DNS Query
+DNS Response      : No DNS Response
+Payload Preview   : 9e 66 1d 6b 00 00 00 00 9d fe 0c 00 00 00 00 00 10 11 12 13 14 15 16 17 18 19 1a 1b 1c 1d 1e 1f
+
+=======================================================
+Timestamp         : 2026-12-12 10:22:06
+Packet Number     : 10
+Source IP         : 8.8.8.8
+Destination IP    : 10.0.2.15
+Protocol          : ICMP
+Source Port       : -
+Destination Port  : -
+DNS Query         : No DNS Query
+DNS Response      : No DNS Response
+Payload Preview   : 9e 66 1d 6b 00 00 00 00 9d fe 0c 00 00 00 00 00 10 11 12 13 14 15 16 17 18 19 1a 1b 1c 1d 1e 1f
+
+=======================================================
+Timestamp         : 2026-12-12 10:22:07
+Packet Number     : 11
+Source IP         : 10.0.2.15
+Destination IP    : 8.8.8.8
+Protocol          : ICMP
+Source Port       : -
+Destination Port  : -
+DNS Query         : No DNS Query
+DNS Response      : No DNS Response
+Payload Preview   : 9f 66 1d 6b 00 00 00 00 7a 02 0d 00 00 00 00 00 10 11 12 13 14 15 16 17 18 19 1a 1b 1c 1d 1e 1f
+
+=======================================================
+Timestamp         : 2026-12-12 10:22:07
+Packet Number     : 12
+Source IP         : 8.8.8.8
+Destination IP    : 10.0.2.15
+Protocol          : ICMP
+Source Port       : -
+Destination Port  : -
+DNS Query         : No DNS Query
+DNS Response      : No DNS Response
+Payload Preview   : 9f 66 1d 6b 00 00 00 00 7a 02 0d 00 00 00 00 00 10 11 12 13 14 15 16 17 18 19 1a 1b 1c 1d 1e 1f
+
+=======================================================
+Timestamp         : 2026-12-12 10:22:10
+Packet Number     : 13
+Source IP         : 10.0.2.15
+Destination IP    : 10.165.93.116
+Protocol          : UDP
+Source Port       : 41637
+Destination Port  : 53
+DNS Query         : example.com
+DNS Response      : No DNS Response
+Payload Preview   : No Raw Payload
+
+=======================================================
+Timestamp         : 2026-12-12 10:22:10
+Packet Number     : 14
+Source IP         : 10.0.2.15
+Destination IP    : 10.165.93.116
+Protocol          : UDP
+Source Port       : 37743
+Destination Port  : 53
+DNS Query         : example.com
+DNS Response      : No DNS Response
+Payload Preview   : No Raw Payload
+
+=======================================================
+Timestamp         : 2026-12-12 10:22:10
+Packet Number     : 15
+Source IP         : 10.165.93.116
+Destination IP    : 10.0.2.15
+Protocol          : UDP
+Source Port       : 53
+Destination Port  : 41637
+DNS Query         : example.com
+DNS Response      : No Readable DNS Answer
+Payload Preview   : No Raw Payload
+
+=======================================================
+Timestamp         : 2026-12-12 10:22:10
+Packet Number     : 16
+Source IP         : 10.165.93.116
+Destination IP    : 10.0.2.15
+Protocol          : UDP
+Source Port       : 53
+Destination Port  : 37743
+DNS Query         : example.com
+DNS Response      : No Readable DNS Answer
+Payload Preview   : No Raw Payload
+
+=======================================================
+Timestamp         : 2026-12-12 10:22:10
+Packet Number     : 17
+Source IP         : 10.0.2.15
+Destination IP    : 104.20.23.154
+Protocol          : TCP
+Source Port       : 48234
+Destination Port  : 443
+DNS Query         : No DNS Query
+DNS Response      : No DNS Response
+Payload Preview   : No Raw Payload
+
+=======================================================
+Timestamp         : 2026-12-12 10:22:10
+Packet Number     : 18
+Source IP         : 104.20.23.154
+Destination IP    : 10.0.2.15
+Protocol          : TCP
+Source Port       : 443
+Destination Port  : 48234
+DNS Query         : No DNS Query
+DNS Response      : No DNS Response
+Payload Preview   : No Raw Payload
+
+=======================================================
+Timestamp         : 2026-12-12 10:22:10
+Packet Number     : 19
+Source IP         : 10.0.2.15
+Destination IP    : 104.20.23.154
+Protocol          : TCP
+Source Port       : 48234
+Destination Port  : 443
+DNS Query         : No DNS Query
+DNS Response      : No DNS Response
+Payload Preview   : No Raw Payload
+
+=======================================================
+Timestamp         : 2026-12-12 10:27:52
+Packet Number     : 1
+Source IP         : 10.0.2.15
+Destination IP    : 10.165.93.116
+Protocol          : UDP
+Source Port       : 34212
+Destination Port  : 53
+DNS Query         : example.com
+DNS Response      : No DNS Response
+Payload Preview   : No Raw Payload
+
+=======================================================
+Timestamp         : 2026-12-12 10:27:53
+Packet Number     : 2
+Source IP         : 10.165.93.116
+Destination IP    : 10.0.2.15
+Protocol          : UDP
+Source Port       : 53
+Destination Port  : 34212
+DNS Query         : example.com
+DNS Response      : example.com -> 104.20.23.154 (A)
+Payload Preview   : No Raw Payload
+
+=======================================================
+Timestamp         : 2026-12-12 10:27:53
+Packet Number     : 3
+Source IP         : 10.0.2.15
+Destination IP    : 10.165.93.116
+Protocol          : UDP
+Source Port       : 35439
+Destination Port  : 53
+DNS Query         : example.com
+DNS Response      : No DNS Response
+Payload Preview   : No Raw Payload
+
+=======================================================
+Timestamp         : 2026-12-12 10:27:53
+Packet Number     : 4
+Source IP         : 10.165.93.116
+Destination IP    : 10.0.2.15
+Protocol          : UDP
+Source Port       : 53
+Destination Port  : 35439
+DNS Query         : example.com
+DNS Response      : example.com -> 2606:4700:8d75:72db:f2ca:cfb:ef6b:ff98 (AAAA)
+Payload Preview   : No Raw Payload
+
+=======================================================
+Timestamp         : 2026-12-12 10:29:13
+Packet Number     : 1
+Source IP         : 10.0.2.15
+Destination IP    : 10.165.93.116
+Protocol          : UDP
+Source Port       : 51730
+Destination Port  : 53
+DNS Query         : example.com
+DNS Response      : No DNS Response
+Payload Preview   : No Raw Payload
+
+=======================================================
+Timestamp         : 2026-12-12 10:29:13
+Packet Number     : 2
+Source IP         : 10.165.93.116
+Destination IP    : 10.0.2.15
+Protocol          : UDP
+Source Port       : 53
+Destination Port  : 51730
+DNS Query         : example.com
+DNS Response      : example.com -> 172.66.147.243 (A)
+Payload Preview   : No Raw Payload
